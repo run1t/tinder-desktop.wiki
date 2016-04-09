@@ -2,8 +2,11 @@ Currently, here are my development priorities:
 
 1. Finish superLike functionality
 2. Finish unmatch functionality
-3. Refactor frontend to use larger pictures
+3. [Refactor frontend to use larger pictures](https://github.com/tinderjs/tinder-desktop/issues/18)
 4. Fix emoji functionality
-5. Add update profile functionality to settings [HELP WANTED]
-6. Correctly remove cache when logging out from app [HELP WANTED]
-7. Cache results from swipe page when navigating between pages [HELP WANTED]
+5. [Get compilation set up and new executables available](https://github.com/tinderjs/tinder-desktop/issues/5)
+6. Add update profile functionality to settings [HELP WANTED]
+7. [Correctly remove cache when logging out from app](https://github.com/tinderjs/tinder-desktop/issues/21) [HELP WANTED]
+8. [Cache results from swipe page when navigating between pages](https://github.com/tinderjs/tinder-desktop/issues/20) [HELP WANTED]
+9. Show total number of matches on messages page [HELP WANTED]
+10. Show time of messages having been sent on messages page [HELP WANTED]
