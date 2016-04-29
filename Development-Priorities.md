@@ -2,11 +2,11 @@ Currently, here the upcoming dev priorities with links to their respective issue
 
 0. [Fix readme and add the funnels to open source]()
 1. [Fix issues with frontend (can't see superlike count, or undo button)]()
-2. [Fix issues with logging out overzealously]()
+2. [Fix issues with logging out overzealously]() **[HELP WANTED]**
 3. [Show an alert when a new message is received]()
 4. [Finish emoji functionality](https://github.com/tinderjs/tinder-desktop/issues/23)
 5. [Support Windows and Linux]()
 6. [Add edit bio functionality](https://github.com/tinderjs/tinder-desktop/issues/22) **[HELP WANTED]**
-7. [Keyboard and mouse shortcuts]()
+7. [Keyboard and mouse shortcuts]() 
 8. [Add message suggestions based on Cleverbot data]()
-9. [Add photo upload functionality]()
+9. [Add photo upload functionality]() **[HELP WANTED]**
