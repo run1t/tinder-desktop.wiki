@@ -10,3 +10,4 @@ Currently, here the upcoming dev priorities with links to their respective issue
 7. [Keyboard and mouse shortcuts]() 
 8. [Add message suggestions based on Cleverbot data]()
 9. [Add photo upload functionality]() **[HELP WANTED]**
+9. [Add an autoliker]() 
