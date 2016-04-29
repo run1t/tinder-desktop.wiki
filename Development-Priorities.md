@@ -2,7 +2,7 @@ Currently, here the upcoming dev priorities with links to their respective issue
 
 1. [~~Finish superLike functionality~~](https://github.com/tinderjs/tinder-desktop/pull/12)
 2. [~~Finish unmatch functionality~~](https://github.com/tinderjs/tinder-desktop/pull/19)
-3. [Refactor frontend to use larger pictures](https://github.com/tinderjs/tinder-desktop/issues/18)
+3. [~~Refactor frontend to use larger pictures](https://github.com/tinderjs/tinder-desktop/issues/18)
 4. [Fix emoji functionality](https://github.com/tinderjs/tinder-desktop/issues/23)
 5. [~~Get compilation set up and new executables available~~](https://github.com/tinderjs/tinder-desktop/issues/5)
 6. [Add update profile functionality to settings](https://github.com/tinderjs/tinder-desktop/issues/22) **[HELP WANTED]**
