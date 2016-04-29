@@ -11,4 +11,4 @@ Currently, here the upcoming dev priorities with links to their respective issue
 8. [Add message suggestions based on Cleverbot data]()
 9. [Add photo upload functionality]() **[HELP WANTED]**
 10. [Add an autoliker]() 
-11. [Add functionality to automatically send a new message upon match]() 
+11. [Add functionality to automatically send a new message upon match]() **[HELP WANTED]**
