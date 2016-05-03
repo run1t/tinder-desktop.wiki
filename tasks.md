@@ -9,6 +9,6 @@
 9. thumbnails running out of window
 10. window not resizable
 11. ~~in profiles drag cursor appears~~
-12. clicking a chat puts content out of top of window
+12. ~~clicking a chat puts content out of top of window~~
 13. ~~also chat is not shown then, only after second click~~
 14. clicking on big photo when swiping puts a green thumb on 
