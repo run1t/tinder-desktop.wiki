@@ -1,7 +1,7 @@
 1. ~~likes remaining is wrong count~~
 2. ~~like remaining -> likes remaining~~
 3. ~~match count is wrong~~
-4. unselected age range is colored too
+4. ~~unselected age range is colored too~~
 5. ~~only icon and text in menu is clickable~~
 6. first time boot app started with detail of matches on messages page while preference was not enabled
 7. work and school is put on a single line
