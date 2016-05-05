@@ -4,7 +4,7 @@
 4. ~~unselected age range is colored too~~
 5. ~~only icon and text in menu is clickable~~
 6. first time boot app started with detail of matches on messages page while preference was not enabled
-7. work and school is put on a single line
+7. ~~work and school is put on a single line~~
 8. ~~profile text does not render user breaks~~
 9. thumbnails running out of window
 10. window not resizable
